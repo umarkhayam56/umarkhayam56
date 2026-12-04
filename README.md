@@ -1,26 +1,37 @@
-
-# 👋 Hi, I'm Umar Khayam
+<!-- ===================== PREMIUM GITHUB PROFILE README ===================== -->
 
 <h1 align="center">
-  <font color="#B7FF00">Software Engineer</font> | Video Editor
+  👋 Hi, I'm Umar Khayam
 </h1>
 
-<h3 align="center">Web Developer | App Developer</h3>
+<h1 align="center">
+  <span style="color:#B7FF00">Software Engineer</span> | Video Editor
+</h1>
+
+<h3 align="center">
+  Web Developer | App Developer | Creative Technologist
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=B7FF00&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%7C+Video+Editor;Web+Development+%7C+App+Development;Building+Modern+Websites+%26+Applications;Creative+Video+Editing;Exploring+AI+%26+Modern+Technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=B7FF00&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%7C+Video+Editor;Building+Modern+Websites+%26+Applications;Python+%7C+Django+%7C+FastAPI;React+%7C+JavaScript+%7C+Firebase;Creative+Video+Editing;Exploring+AI+%26+Modern+Technologies" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20Development%20%7C%20App%20Development%20%7C%20Video%20Editing-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/FOCUS-Web%20Development%20%7C%20App%20Development%20%7C%20Video%20Editing-B7FF00?style=for-the-badge&labelColor=101010" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-white?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/LOCATION-Islamabad%2C%20Pakistan-white?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/STATUS-Available%20%7C%20Always%20Learning-B7FF00?style=for-the-badge&labelColor=101010" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Available%20%7C%20Always%20Learning-B7FF00?style=for-the-badge&labelColor=101010" />
+  <a href="https://umarstudio.online/">
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-B7FF00?style=for-the-badge&labelColor=101010" />
+  </a>
+  <a href="https://github.com/umarkhayam56">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-white?style=for-the-badge&labelColor=101010" />
+  </a>
 </p>
 
 ---
@@ -29,111 +40,163 @@
 
 I'm Umar Khayam, a Software Engineer passionate about building modern websites, developing applications, creating digital experiences, and editing videos.
 
-I enjoy transforming ideas into practical digital products through web development, application development, creative editing, and modern technologies.
+I enjoy transforming ideas into practical digital products through software development, web technologies, creative editing, and modern tools.
 
 - 💻 Software Engineer focused on software and web development.
 - 🌐 Web Developer building modern and responsive websites.
 - 📱 App Developer interested in practical mobile applications.
 - 🎬 Video Editor creating engaging and creative visual content.
+- 🐍 Working with Python and backend development technologies.
+- ⚛️ Building interactive web experiences with JavaScript and React.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🔥 Working on real-world projects and digital solutions.
+- 🔥 Developing real-world projects and digital solutions.
 - 📍 Based in Islamabad, Pakistan.
 
-**My Goal:** To build useful digital products, improve my technical skills, work on real-world projects, and grow as a professional Software Engineer.
+### 🎯 My Mission
+
+To build useful digital products, develop professional websites and applications, solve real-world problems, and continuously grow as a Software Engineer.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-### 💻 Programming & Development
+### 💻 Programming Languages & Web Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,cpp,python,kotlin,cs,php" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,java,cpp,kotlin,cs,php&theme=dark" />
 </p>
 
-### 🗄️ Database & Backend
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,fastapi,supabase" />
+### 🐍 Python & Backend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Backend%20Development-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-Web%20Framework-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-API%20Development-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
+
+### 🗄️ Database & Backend Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=firebase,mysql,supabase&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" />
 </p>
 
 ### ⚙️ Tools & Platforms
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio,photoshop" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,androidstudio,photoshop&theme=dark" />
 </p>
 
-### 🎬 Video Editing
+### 🎬 Video Editing & Creative Tools
 
-- Adobe Premiere Pro
-- Adobe After Effects
-- CapCut
-- InShot
+<p align="center">
+  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=black" />
+  <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=black" />
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
+  <img src="https://img.shields.io/badge/InShot-FF6B81?style=for-the-badge&logo=inshot&logoColor=white" />
+</p>
 
 ---
 
-## 🌟 Featured Projects
+# 🌟 Featured Projects
 
-### 1. 📸 AteeQ Studio — Photography & Videography Website
+## 📸 1. AteeQ Studio
+### Photography & Videography Business Website
 
-A premium website developed for AteeQ Studio, a photography and videography business. The website is designed to showcase creative work, services, packages, and provide customers with a smooth booking experience.
+<p align="center">
+  <a href="https://ateeqstudio.com/">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Website-ateeqstudio.com-B7FF00?style=for-the-badge&labelColor=101010" />
+  </a>
+</p>
 
-**Key Features:**
+A premium photography and videography website developed for AteeQ Studio. The platform showcases creative services, photography portfolios, packages, and customer booking functionality.
 
-- 🎨 Premium and modern website design.
+### ✨ Key Features
+
+- 🎨 Premium modern website design.
 - 🏠 Attractive homepage with hero slideshow.
-- 📸 Portfolio section for showcasing photography and videography work.
-- 💍 Wedding, event, school, and other photography services.
-- 📦 Packages section with pricing and package details.
-- 📅 Booking calendar for selecting preferred dates.
-- 📝 Customer booking details and booking summary.
+- 📸 Photography and videography portfolio.
+- 💍 Wedding, event, school, and business photography services.
+- 📦 Packages section with pricing and details.
+- 📅 Interactive booking calendar.
+- 📝 Customer booking form and booking summary.
 - 📲 WhatsApp booking integration.
 - 💬 WhatsApp and email contact options.
 - ⭐ Testimonials section.
-- 🛠️ Admin Panel for website content management.
+- 🛠️ Admin Panel for content management.
 - 🖼️ Image upload functionality.
-- 📱 Responsive layout for mobile and desktop.
+- 📱 Responsive mobile and desktop layout.
 - 🌐 Custom domain configuration.
+- ⚙️ Website content management functionality.
 
-**Technologies & Tools:**
+### 🧰 Technologies & Tools
 
-HTML, CSS, JavaScript, Python, Supabase, Git, GitHub, Vercel.
-
-🌐 **Website:** [ateeqstudio.com](https://ateeqstudio.com/)
+HTML | CSS | JavaScript | Python | Supabase | Git | GitHub | Vercel
 
 ---
 
-### 2. 🌿 SWAVIA Botanicals — E-commerce Website
+## 🌿 2. SWAVIA Botanicals
+### E-commerce Website
 
-A modern e-commerce website built for SWAVIA Botanicals, featuring product browsing, customer ordering, order tracking, and administration functionality.
+<p align="center">
+  <a href="https://www.swavia.store/">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Website-swavia.store-B7FF00?style=for-the-badge&labelColor=101010" />
+  </a>
+</p>
 
-**Key Features:**
+A modern e-commerce platform developed for SWAVIA Botanicals, providing a smooth online shopping experience with product browsing, customer ordering, order tracking, and administration features.
+
+### ✨ Key Features
 
 - 🛍️ Product listing and product details.
-- 🛒 Customer shopping and guest checkout.
+- 🛒 Shopping cart functionality.
+- 👤 Guest checkout.
 - 📦 Cash on Delivery (COD) checkout.
 - 🔎 Order tracking functionality.
-- 🔐 Admin dashboard.
+- 🔐 Secure Admin Dashboard.
 - 🗂️ Product and category management.
 - 🎟️ Coupon and discount management.
 - 📊 Order administration.
 - 🔥 Firebase integration.
 - 💬 WhatsApp order communication.
 - 📱 Responsive design.
+- ⚙️ E-commerce administration functionality.
 
-**Technologies:**
+### 🧰 Technologies
 
-JavaScript, React, Firebase, Next.js, Vercel.
-
-🌐 **Live Website:** [swavia.store](https://www.swavia.store/)
+JavaScript | React | Next.js | Firebase | Vercel
 
 ---
 
-### 3. 💼 Umar Studio — Personal Portfolio Website
+## 💼 3. Umar Studio
+### Personal Portfolio Website
 
-My personal portfolio website created to showcase my professional profile, web development work, projects, skills, and creative video editing services.
+<p align="center">
+  <a href="https://umarstudio.online/">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Portfolio-umarstudio.online-B7FF00?style=for-the-badge&labelColor=101010" />
+  </a>
+</p>
 
-**Key Features:**
+My personal portfolio website designed to showcase my professional profile, development projects, web development services, and creative video editing work.
+
+### ✨ Key Features
 
 - 🎨 Premium black and neon-lime visual theme.
 - 💻 Web development portfolio.
@@ -142,24 +205,23 @@ My personal portfolio website created to showcase my professional profile, web d
 - 📂 Projects showcase.
 - 💰 Services and pricing.
 - 📲 WhatsApp contact integration.
-- 📧 Email contact.
+- 📧 Email contact functionality.
 - 🔥 Firebase integration.
 - 🛠️ Admin functionality.
-- 📱 Responsive design.
+- 📱 Responsive website layout.
 
-**Technologies:**
+### 🧰 Technologies
 
-HTML, CSS, JavaScript, React, Firebase.
-
-🌐 **Live Website:** [umarstudio.online](https://umarstudio.online/)
+HTML | CSS | JavaScript | React | Firebase
 
 ---
 
-### 4. 🤖 AI Health Advisor
+## 🤖 4. AI Health Advisor
+### AI-Based Health Assistance Project
 
-An AI-based project exploring health-related assistance through text and voice interaction. The project focuses on AI technologies and intelligent health-related information processing.
+An AI-based project exploring health-related assistance through text and voice interaction. The project focuses on intelligent information processing, AI concepts, and API-based backend development.
 
-**Key Features:**
+### ✨ Key Features
 
 - 💬 Text-based AI interaction.
 - 🎙️ Voice interaction exploration.
@@ -167,18 +229,19 @@ An AI-based project exploring health-related assistance through text and voice i
 - 📚 Retrieval-Augmented Generation (RAG).
 - 🖼️ Computer Vision exploration.
 - ⚙️ API-based backend architecture.
+- 🤖 AI-powered information assistance.
 
-**Technologies:**
+### 🧰 Technologies
 
-Python, FastAPI, LLM, RAG, CNN, YOLO.
+Python | FastAPI | LLM | RAG | CNN | YOLO
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=umarkhayam56&show_icons=true&theme=transparent&title_color=B7FF00&icon_color=B7FF00&text_color=FFFFFF&border_color=303030&hide_border=false&rank_icon=github" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarkhayam56&layout=compact&theme=transparent&title_color=B7FF00&text_color=FFFFFF&border_color=303030&hide_border=false" alt="Top Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=umarkhayam56&show_icons=true&theme=transparent&title_color=B7FF00&icon_color=B7FF00&text_color=FFFFFF&border_color=303030&hide_border=false&rank_icon=github" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=umarkhayam56&layout=compact&theme=transparent&title_color=B7FF00&text_color=FFFFFF&border_color=303030&hide_border=false" alt="Top Languages" />
 </p>
 
 ---
@@ -186,7 +249,7 @@ Python, FastAPI, LLM, RAG, CNN, YOLO.
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=umarkhayam56&theme=dark&background=0D1117&border=303030&ring=B7FF00&fire=B7FF00&currStreakLabel=B7FF00" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=umarkhayam56&theme=dark&background=0D1117&border=303030&ring=B7FF00&fire=B7FF00&currStreakLabel=B7FF00" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -194,7 +257,7 @@ Python, FastAPI, LLM, RAG, CNN, YOLO.
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umarkhayam56&bg_color=0D1117&color=FFFFFF&line=B7FF00&point=B7FF00&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umarkhayam56&bg_color=0D1117&color=FFFFFF&line=B7FF00&point=B7FF00&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" />
 </p>
 
 ---
@@ -203,13 +266,29 @@ Python, FastAPI, LLM, RAG, CNN, YOLO.
 
 - 🚀 Build modern and professional websites.
 - 💻 Improve my Web Development skills.
+- 🐍 Improve Python and backend development skills.
+- 🌐 Explore Django and FastAPI development.
 - 📱 Develop practical mobile applications.
 - 🤖 Explore Artificial Intelligence and Machine Learning.
-- 🎬 Improve my Video Editing and storytelling skills.
+- 🎬 Improve video editing and storytelling skills.
 - 🌍 Work on real-world projects.
 - 🤝 Collaborate with developers and creative professionals.
 - 📚 Continue learning modern technologies.
 - 🛠️ Build useful digital products for clients and businesses.
+
+---
+
+## 💡 Professional Interests
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Engineering-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Web%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/App%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Python%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Backend%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Video%20Editing-B7FF00?style=for-the-badge&labelColor=101010" />
+</p>
 
 ---
 
@@ -232,24 +311,24 @@ Python, FastAPI, LLM, RAG, CNN, YOLO.
 
 ---
 
-## 💡 My Professional Interests
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Software%20Engineering-B7FF00?style=for-the-badge&labelColor=101010" />
-  <img src="https://img.shields.io/badge/Web%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
-  <img src="https://img.shields.io/badge/App%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
-  <img src="https://img.shields.io/badge/Video%20Editing-B7FF00?style=for-the-badge&labelColor=101010" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-B7FF00?style=for-the-badge&labelColor=101010" />
-</p>
-
----
+## 👁️ Profile Visitors
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=umarkhayam56&label=PROFILE%20VIEWS&color=B7FF00&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<h3 align="center">✨ Keep Learning. Keep Building. Keep Growing. ✨</h3>
+---
+
+<h2 align="center">
+  ✨ Keep Learning. Keep Building. Keep Growing. ✨
+</h2>
+
+<p align="center">
+  <b>Turning Ideas Into Digital Experiences.</b>
+</p>
 
 <p align="center">
   <i>Thanks for visiting my GitHub profile!</i>
 </p>
+
+<!-- ===================== END OF README ===================== -->
