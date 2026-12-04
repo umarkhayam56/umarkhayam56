@@ -1,31 +1,45 @@
+
 # 👋 Hi, I'm Umar Khayam
 
-<h3 align="center"> Software Engineer | Video Editor | Web Developer | App Developer</h3>
+<h1 align="center">
+  <font color="#B7FF00">Software Engineer</font> | Video Editor
+</h1>
+
+<h3 align="center">Web Developer | App Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=B7FF00&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Web+Development+%7C+App+Development;Creative+Video+Editing;Exploring+AI+%26+Modern+Technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=B7FF00&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Software+Engineer+%7C+Video+Editor;Web+Development+%7C+App+Development;Building+Modern+Websites+%26+Applications;Creative+Video+Editing;Exploring+AI+%26+Modern+Technologies" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Focus-Web%20Development%20%7C%20App%20Development%20%7C%20Video%20Editing-B7FF00?style=for-the-badge&labelColor=101010" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-white?style=for-the-badge&labelColor=101010" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-B7FF00?style=for-the-badge&labelColor=101010" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Available%20%7C%20Always%20Learning-B7FF00?style=for-the-badge&labelColor=101010" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm Umar Khayam, a Software Engineering student passionate about building websites, developing applications, editing videos, and exploring modern technologies.
+I'm Umar Khayam, a Software Engineer passionate about building modern websites, developing applications, creating digital experiences, and editing videos.
 
-- 🎓 Software Engineer.
-- 💻 Interested in Web Development and Mobile App Development.
-- 🎬 Learning and working on creative Video Editing.
-- 🤖 Exploring Artificial Intelligence and modern technologies.
-- 🌱 Always improving my programming and problem-solving skills.
+I enjoy transforming ideas into practical digital products through web development, application development, creative editing, and modern technologies.
+
+- 💻 Software Engineer focused on software and web development.
+- 🌐 Web Developer building modern and responsive websites.
+- 📱 App Developer interested in practical mobile applications.
+- 🎬 Video Editor creating engaging and creative visual content.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🔥 Working on real-world projects and digital solutions.
 - 📍 Based in Islamabad, Pakistan.
 
-**My goal:** To become a skilled developer, build useful digital products, and keep growing through real-world projects.
+**My Goal:** To build useful digital products, improve my technical skills, work on real-world projects, and grow as a professional Software Engineer.
 
 ---
 
@@ -40,7 +54,7 @@ I'm Umar Khayam, a Software Engineering student passionate about building websit
 ### 🗄️ Database & Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,fastapi" />
+  <img src="https://skillicons.dev/icons?i=firebase,mysql,fastapi,supabase" />
 </p>
 
 ### ⚙️ Tools & Platforms
@@ -60,18 +74,103 @@ I'm Umar Khayam, a Software Engineering student passionate about building websit
 
 ## 🌟 Featured Projects
 
-### 1. SWAVIA – E-commerce Website
-A website project focused on creating a clean shopping experience with product browsing, customer ordering, and administration features.
+### 1. 📸 AteeQ Studio — Photography & Videography Website
 
-**Technologies:** Web Development, JavaScript, Firebase.
+A premium website developed for AteeQ Studio, a photography and videography business. The website is designed to showcase creative work, services, packages, and provide customers with a smooth booking experience.
 
-### 2. AI Health Advisor
-An AI-based project exploring health-related assistance through text and voice interaction, with technologies such as LLM, RAG, CNN, YOLO, Python, and FastAPI.
+**Key Features:**
 
-### 3. Personal Portfolio Website
-My personal portfolio showcasing my development work, skills, projects, and creative video editing.
+- 🎨 Premium and modern website design.
+- 🏠 Attractive homepage with hero slideshow.
+- 📸 Portfolio section for showcasing photography and videography work.
+- 💍 Wedding, event, school, and other photography services.
+- 📦 Packages section with pricing and package details.
+- 📅 Booking calendar for selecting preferred dates.
+- 📝 Customer booking details and booking summary.
+- 📲 WhatsApp booking integration.
+- 💬 WhatsApp and email contact options.
+- ⭐ Testimonials section.
+- 🛠️ Admin Panel for website content management.
+- 🖼️ Image upload functionality.
+- 📱 Responsive layout for mobile and desktop.
+- 🌐 Custom domain configuration.
 
-🌐 **Portfolio:** [umarstudio.online](https://umarstudio.online/)
+**Technologies & Tools:**
+
+HTML, CSS, JavaScript, Python, Supabase, Git, GitHub, Vercel.
+
+🌐 **Website:** [ateeqstudio.com](https://ateeqstudio.com/)
+
+---
+
+### 2. 🌿 SWAVIA Botanicals — E-commerce Website
+
+A modern e-commerce website built for SWAVIA Botanicals, featuring product browsing, customer ordering, order tracking, and administration functionality.
+
+**Key Features:**
+
+- 🛍️ Product listing and product details.
+- 🛒 Customer shopping and guest checkout.
+- 📦 Cash on Delivery (COD) checkout.
+- 🔎 Order tracking functionality.
+- 🔐 Admin dashboard.
+- 🗂️ Product and category management.
+- 🎟️ Coupon and discount management.
+- 📊 Order administration.
+- 🔥 Firebase integration.
+- 💬 WhatsApp order communication.
+- 📱 Responsive design.
+
+**Technologies:**
+
+JavaScript, React, Firebase, Next.js, Vercel.
+
+🌐 **Live Website:** [swavia.store](https://www.swavia.store/)
+
+---
+
+### 3. 💼 Umar Studio — Personal Portfolio Website
+
+My personal portfolio website created to showcase my professional profile, web development work, projects, skills, and creative video editing services.
+
+**Key Features:**
+
+- 🎨 Premium black and neon-lime visual theme.
+- 💻 Web development portfolio.
+- 🎬 Video editing portfolio.
+- 🧑‍💻 Professional About section.
+- 📂 Projects showcase.
+- 💰 Services and pricing.
+- 📲 WhatsApp contact integration.
+- 📧 Email contact.
+- 🔥 Firebase integration.
+- 🛠️ Admin functionality.
+- 📱 Responsive design.
+
+**Technologies:**
+
+HTML, CSS, JavaScript, React, Firebase.
+
+🌐 **Live Website:** [umarstudio.online](https://umarstudio.online/)
+
+---
+
+### 4. 🤖 AI Health Advisor
+
+An AI-based project exploring health-related assistance through text and voice interaction. The project focuses on AI technologies and intelligent health-related information processing.
+
+**Key Features:**
+
+- 💬 Text-based AI interaction.
+- 🎙️ Voice interaction exploration.
+- 🧠 Large Language Model (LLM) concepts.
+- 📚 Retrieval-Augmented Generation (RAG).
+- 🖼️ Computer Vision exploration.
+- ⚙️ API-based backend architecture.
+
+**Technologies:**
+
+Python, FastAPI, LLM, RAG, CNN, YOLO.
 
 ---
 
@@ -102,12 +201,15 @@ My personal portfolio showcasing my development work, skills, projects, and crea
 
 ## 🎯 Current Goals
 
-- 🚀 Improve my Web Development skills.
-- 📱 Build practical Mobile Applications.
-- 🤖 Explore AI and Machine Learning.
-- 🎬 Improve my Video Editing and storytelling.
-- 🌍 Work on real-world projects and collaborate with developers.
-- 📚 Keep learning new technologies.
+- 🚀 Build modern and professional websites.
+- 💻 Improve my Web Development skills.
+- 📱 Develop practical mobile applications.
+- 🤖 Explore Artificial Intelligence and Machine Learning.
+- 🎬 Improve my Video Editing and storytelling skills.
+- 🌍 Work on real-world projects.
+- 🤝 Collaborate with developers and creative professionals.
+- 📚 Continue learning modern technologies.
+- 🛠️ Build useful digital products for clients and businesses.
 
 ---
 
@@ -126,6 +228,18 @@ My personal portfolio showcasing my development work, skills, projects, and crea
   <a href="mailto:umarstudio056@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-B7FF00?style=for-the-badge&logo=gmail&logoColor=black&labelColor=101010" />
   </a>
+</p>
+
+---
+
+## 💡 My Professional Interests
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Engineering-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Web%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/App%20Development-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Video%20Editing-B7FF00?style=for-the-badge&labelColor=101010" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-B7FF00?style=for-the-badge&labelColor=101010" />
 </p>
 
 ---
